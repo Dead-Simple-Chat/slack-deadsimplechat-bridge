@@ -1,4 +1,4 @@
-# Slack ↔ DeadSimpleChat Glue Service
+# Slack ↔ DeadSimpleChat Bridge Service
 
 This service mirrors messages between a Slack channel and a DeadSimpleChat chat room.  
 Messages posted in Slack are pushed into DeadSimpleChat and vice versa, providing a near real-time, bi-directional bridge.
