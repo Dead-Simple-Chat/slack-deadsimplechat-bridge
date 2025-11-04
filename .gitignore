@@ -30,3 +30,4 @@ tmp/
 # Project-specific
 config/channel-mappings.json
 llms.txt
+codex.txt
