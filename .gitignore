@@ -1,0 +1,32 @@
+# Environment
+.env
+.env.*
+
+# Node.js
+node_modules/
+dist/
+package-lock.json
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# Logs
+*.log
+logs/
+
+# Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache/build artefacts
+coverage/
+.nyc_output/
+tmp/
+*.tsbuildinfo
+
+# Project-specific
+config/channel-mappings.json
+llms.txt
